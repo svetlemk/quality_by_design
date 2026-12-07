@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Quality engineering portfolio exploring AI, automation, systems analysis and web accessibility." name="description"/>
+<title>
+   Quality by Design | Quality Engineering Portfolio
+  </title>
+<link href="vendor/bootstrap.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="vendor/bootstrap.bundle.min.js">
+</script>
+<script defer="" src="script.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">
+   Skip to content
+  </a>
+<header>
+<nav aria-label="Main navigation" class="navbar navbar-expand-lg container-xl py-3">
+<a class="brand navbar-brand d-flex align-items-center gap-2" href="#home">
+<span class="mark">
+      Q.
+     </span>
+     Quality by Design
+    </a>
+<button aria-controls="links" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#links" data-bs-toggle="collapse" id="menu" type="button">
+<span class="navbar-toggler-icon">
+</span>
+</button>
+<div class="collapse navbar-collapse" id="links">
+<ul class="navbar-nav ms-auto gap-lg-2">
+<li class="nav-item"><a class="nav-link" href="#agents">AI agents</a></li><li class="nav-item">
+<a class="nav-link" href="#ai">AI + SDLC</a>
+</li>
+<li class="nav-item"><a class="nav-link" href="#practice">QA in practice</a></li><li class="nav-item">
+<a class="nav-link" href="#automation">
+        Automation
+       </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#testing-tree">E2E testing</a></li>
+<li class="nav-item"><a class="nav-link" href="#systems">
+        Systems
+       </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#web">
+        Web quality
+       </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#projects">
+        Projects
+       </a>
+</li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li></ul>
+</div>
+</nav>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="container-xl">
+<div class="row align-items-center g-4 g-lg-5">
+<div class="col-12 col-lg-7">
+<div>
+<p class="eyebrow">
+         PERSONAL QUALITY ENGINEERING PORTFOLIO
+        </p>
+<h1>
+         Quality starts
+         <em>
+          with design.
+         </em>
+</h1>
+<p class="lead">Explore how I bring AI-assisted automation, failure-first testing and evidence-based QA into every stage of the software lifecycle.</p>
+<div class="actions d-flex flex-wrap gap-2">
+<a class="btn btn-primary" href="#projects">
+          Explore case study →
+         </a>
+<a class="btn secondary btn-outline-primary" href="#automation">
+          Try the QA lab
+         </a>
+</div>
+<p class="small">
+         QA Engineer · SDET · Continuous learner
+        </p>
+</div>
+</div>
+<div class="col-12 col-lg-5">
+<div class="hero-panel">
+<p class="eyebrow">
+         THE ENGINEERING LIFECYCLE
+        </p>
+<ol class="pipeline">
+<li>
+<span>
+           01
+          </span>
+          Understand requirements
+         </li>
+<li>
+<span>
+           02
+          </span>
+          Model the system
+         </li>
+<li>
+<span>
+           03
+          </span>
+          Design and build
+         </li>
+<li>
+<span>
+           04
+          </span>
+          Automate and validate
+         </li>
+<li>
+<span>
+           05
+          </span>
+          Report and improve
+         </li>
+</ol>
+<p class="panel-note">
+         AI assists at every stage. Human judgment validates the results.
+        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="container-xl content">
+<section aria-labelledby="ai-heading" class="ai-lifecycle" id="ai">
+<p class="eyebrow">01 / AI-ASSISTED QUALITY ENGINEERING</p>
+<h2 id="ai-heading">Quality engineering at every stage of the SDLC</h2>
+<p class="intro">I work on quality from the first requirement through release. AI helps me review risk, draft test ideas, investigate failures, and improve automation—but I verify the result with real execution and evidence.</p>
+<div class="ai-process-note"><strong>My approach:</strong> understand → prompt → review → test → report.</div>
+<div class="sdlc-summary">
+<p><strong>Before development:</strong> I clarify acceptance criteria, challenge edge cases, and connect test scenarios to business risk. AI helps outline positive, negative, and boundary cases; I decide what matters most.</p>
+<p><strong>During development:</strong> I review UI, API, and data behavior, maintain reusable Selenium/Cucumber automation, and use AI to suggest refactors or troubleshoot selectors. I review code changes and rerun the affected tests.</p>
+<p><strong>Before and after release:</strong> I execute regression and end-to-end flows, attach clear pass/fail evidence, log defects, and investigate unexpected behavior instead of dismissing failures as flaky.</p>
+</div>
+<div class="agent-playbook mt-4" id="agents">
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-2"><div><p class="eyebrow mb-1">PRACTICAL AI-AGENT WORKFLOW</p><h3>How I use an agent without handing over QA judgment</h3></div><span class="badge text-bg-light">Human-in-the-loop</span></div>
+<ol class="agent-steps">
+<li><strong>Give context:</strong> Share a sanitized user story, acceptance criteria and a sample data contract—never credentials or patient data.</li>
+<li><strong>Assign one task:</strong> Ask for a coverage matrix, edge cases, test skeleton, SQL checks or a failure summary.</li>
+<li><strong>Require a structured result:</strong> Include test ID, scenario, preconditions, action, expected result and requirement mapping.</li>
+<li><strong>Review critically:</strong> Compare the output to business rules, reject unsupported assumptions and correct flaky assertions.</li>
+<li><strong>Execute and inspect:</strong> Run the tests in a controlled environment; inspect traces, API responses and SQL results.</li>
+<li><strong>Close the loop:</strong> Log defects with evidence, update regression coverage and feed verified findings into the next sprint.</li>
+<li><strong>Save and improve:</strong> Keep effective, sanitized prompts and workflow templates; update agents with confirmed lessons and review them before reuse.</li></ol>
+<div class="agent-example"><strong>Sample agent request</strong><p class="mb-0">“Using these sanitized acceptance criteria, draft positive, negative and boundary tests. Show expected results and mark missing requirements as questions. Do not invent API fields.”</p></div>
+<p class="small mt-3 mb-0"><strong>Tool roles:</strong> ChatGPT for scenario review and explanations; GitHub Copilot or Amazon Q for code suggestions; Playwright for executable browser tests; SQL and logs for independent verification. These tools assist—they do not replace validation.</p>
+</div>
+</section><section aria-labelledby="practice-heading" class="practice-section" id="practice">
+<p class="eyebrow">02 / QA IN PRACTICE</p>
+<h2 id="practice-heading">From test failures to reliable releases</h2>
+<p class="intro">A few examples of how I use automation, AI assistance, and careful defect analysis in real quality-engineering work. Details are generalized to avoid exposing internal project information.</p>
+<div aria-label="Quality engineering outcomes" class="practice-metrics row g-3 mt-1" role="group">
+<div class="col-12 col-md-4"><article class="practice-metric h-100"><h3 class="metric-number">Expanded</h3><span>regression coverage</span><p>Enhanced reusable Selenium and Cucumber tests across important workflows and user roles.</p></article></div>
+<div class="col-12 col-md-4"><article class="practice-metric h-100"><h3 class="metric-number">Debugging</h3><span>stronger failure analysis</span><p>Improved diagnostic helpers, clearer failure evidence, and faster investigation of test and application issues.</p></article></div>
+<div class="col-12 col-md-4"><article class="practice-metric h-100"><h3 class="metric-number">Reporting</h3><span>traceable test records</span><p>Organized execution results, pass/fail records, screenshots, and defects to support release decisions.</p></article></div>
+</div>
+<div class="row g-3 mt-2">
+<div class="col-lg-6"><article class="practice-story h-100">
+<p class="eyebrow">AUTOMATION THAT SCALES</p>
+<h3>Build once, reuse across the suite</h3>
+<p>I expanded and enhanced regression coverage across important user roles and workflows. Reusable Cucumber steps, page objects, and shared interaction helpers improved consistency, while enhanced debugging and detailed execution records made failures easier to reproduce and review.</p>
+<p class="practice-result"><strong>Why it matters:</strong> broader coverage, easier troubleshooting, reliable reporting records, and greater confidence before releases.</p>
+</article></div>
+<div class="col-lg-6"><article class="practice-story h-100">
+<p class="eyebrow">AI-ASSISTED TROUBLESHOOTING</p>
+<h3>Diagnose → fix → run → verify</h3>
+<p>During a UI migration, I used AI assistance to trace broken selectors, review component changes, and draft targeted fixes. I ran affected scenarios and the broader regression suite before accepting changes. When failures came from application state or authentication—not the tests—I treated them as product or environment issues to investigate.</p>
+<p class="practice-result"><strong>Why it matters:</strong> faster debugging with verified fixes, clear failure reporting, and real defects kept visible.</p>
+</article></div>
+</div>
+<div class="practice-strip mt-3">
+<div><strong>Failure-first testing</strong><span>Invalid inputs, authorization boundaries, pagination, error handling and real user flows.</span></div>
+<div><strong>Evidence over assumptions</strong><span>Maintain reviewable test execution records, pass/fail reports, screenshots, and reproducible defect evidence.</span></div>
+<div><strong>Responsible AI</strong><span>Use focused agents and reusable prompts; check outputs for hallucinations and verify every fix.</span></div>
+</div>
+</section>
+<section aria-labelledby="testing-tree-heading" class="testing-tree-section" id="testing-tree">
+<div class="row g-4 align-items-center">
+<div class="col-12 col-lg-5">
+<p class="eyebrow">QUALITY ENGINEERING / FULL SYSTEM COVERAGE</p>
+<h2 id="testing-tree-heading">End-to-end testing protects the real user experience</h2>
+<p class="lead">Unit tests check the pieces. Integration tests check their connections. End-to-end tests validate that a customer can finish the whole journey—even when multiple systems are involved.</p>
+<ul class="e2e-highlights"><li><strong>Full flow:</strong> UI → API → data → confirmation.</li><li><strong>Real risks:</strong> catch broken cross-system workflows.</li><li><strong>Release confidence:</strong> test critical journeys before deployment.</li></ul>
+<a class="btn btn-primary" href="#automation">Explore the QA testing demo</a>
+</div>
+<div class="col-12 col-lg-7">
+<figure class="testing-tree-figure">
+<img alt="Testing tree with birds and three layers: unit tests, integration tests, and end-to-end tests. Notes describe how E2E testing protects complete workflows." class="img-fluid" height="1024" loading="lazy" src="images/testing-tree-e2e.jpg" width="1536"/>
+<figcaption>An original AI-generated illustration of a balanced testing strategy.</figcaption>
+</figure>
+</div>
+</div>
+</section><section id="automation">
+<p class="eyebrow">04 / HANDS-ON LAB</p>
+<h2>
+      Test automation playground
+     </h2>
+<p class="intro">
+      An interactive order calculator with an intentional defect mode. Compare the displayed total with an independent expected-value calculation.
+     </p>
+<div class="row g-4">
+<div class="col-12 col-lg-6">
+<article class="lab card h-100 p-3 p-lg-4">
+<h3>
+         Order calculator
+        </h3>
+<form id="order-form" novalidate="">
+<div class="row g-3">
+<label class="col-12 col-sm-6 form-label mb-0" for="quantity">
+           Quantity
+           <input class="form-control mt-1" id="quantity" min="1" required="" step="1" type="number" value="2"/>
+</label>
+<label class="col-12 col-sm-6 form-label mb-0" for="price">
+           Unit price ($)
+           <input class="form-control mt-1" id="price" min="0.01" required="" step="0.01" type="number" value="25"/>
+</label>
+<label class="col-12 col-sm-6 form-label mb-0" for="discount">
+           Discount (%)
+           <input class="form-control mt-1" id="discount" max="100" min="0" required="" step="any" type="number" value="10"/>
+</label>
+</div>
+<label class="check d-flex align-items-center gap-2 my-3">
+<input class="form-check-input" id="defect" type="checkbox"/>
+          Simulate defect: ignore discount
+         </label>
+<div class="total d-flex justify-content-between align-items-center">
+          Displayed total
+          <output data-testid="order-total" id="order-total">
+           $45.00
+          </output>
+</div>
+<button class="btn btn-primary" type="submit">
+          Run validation
+         </button>
+<button class="reset btn btn-link" type="reset">
+          Reset
+         </button>
+</form>
+<div aria-live="polite" id="result" role="status">
+         Ready for validation.
+        </div>
+</article>
+</div>
+<div class="col-12 col-lg-6">
+<article class="lab card h-100 p-3 p-lg-4">
+<h3>
+         Example Playwright test
+        </h3>
+<p class="muted">
+         Starter script — not an execution report.
+        </p>
+<pre><code>test('applies discount', async ({ page }) =&gt; {
+  await page.goto('/');
+  await page.getByLabel('Quantity', { exact: true }).fill('2');
+  await page.getByLabel('Unit price ($)').fill('25');
+  await page.getByLabel('Discount (%)').fill('10');
+  await expect(page.getByTestId('order-total'))
+    .toHaveText('$45.00');
+});</code></pre>
+<p class="small">
+         The browser validation demo is JavaScript, not a live Playwright runner. Run the included tests locally to produce real results.
+        </p>
+</article>
+</div>
+</div>
+<p class="mt-4 mb-0"></p></section>
+<section id="systems">
+<p class="eyebrow">05 / ARCHITECTURE &amp; ANALYSIS</p>
+<h2>
+      Understand the system before testing it
+     </h2>
+<p class="intro">
+      Translate requirements, data flows, entities and business rules into meaningful test coverage.
+     </p>
+<div aria-label="Proposed order system architecture" class="architecture" role="group">
+<div>
+       Presentation layer
+       <small>
+        HTML / CSS / JavaScript
+       </small>
+</div>
+<span aria-hidden="true">
+       ↓
+      </span>
+<div>
+       Application layer
+       <small>
+        Proposed REST API / business rules
+       </small>
+</div>
+<span aria-hidden="true">
+       ↓
+      </span>
+<div>
+       Data layer
+       <small>
+        Proposed PostgreSQL / orders / items
+       </small>
+</div>
+</div>
+<p class="small">
+      Conceptual future architecture. The current playground is entirely client-side.
+     </p>
+<div class="table-wrap table-responsive">
+<table class="table align-middle mb-0">
+<caption>
+        From systems analysis to test coverage
+       </caption>
+<thead>
+<tr>
+<th scope="col">
+          Analysis artifact
+         </th>
+<th scope="col">
+          QA application
+         </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+          Context / data flow diagram
+         </td>
+<td>
+          Integration boundaries and data validation
+         </td>
+</tr>
+<tr>
+<td>
+          Entity relationship diagram
+         </td>
+<td>
+          Database integrity and SQL checks
+         </td>
+</tr>
+<tr>
+<td>
+          Decision table
+         </td>
+<td>
+          Business rule combinations and edge cases
+         </td>
+</tr>
+<tr>
+<td>
+          Wireframes
+         </td>
+<td>
+          UI behavior and accessibility
+         </td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="web">
+<p class="eyebrow">06 / USER EXPERIENCE</p>
+<h2>
+      Responsive design is a testing discipline
+     </h2>
+<p class="intro">Check the same registration experience on desktop, tablet, and mobile. Verify successful sign-up and clear validation for missing names, invalid emails, and weak passwords.</p>
+<div class="device-showcase mt-3">
+<figure class="device-card">
+<img alt="Desktop website illustration showing a completed registration using sample test data and a success message." class="img-fluid rounded-4" loading="lazy" src="images/desktop-registration-success.png"/>
+<figcaption class="mt-2 small text-center"><strong>Desktop website:</strong> happy path with registration completed using sample test data.</figcaption>
+</figure>
+<figure class="device-card">
+<img alt="Tablet illustration showing the registration form ready for data entry on an iPad-sized screen." class="img-fluid rounded-4" loading="lazy" src="images/tablet-registration-form.png"/>
+<figcaption class="mt-2 small text-center"><strong>iPad tablet:</strong> clean registration form in its normal state before submission.</figcaption>
+</figure>
+<figure class="device-card">
+<img alt="iPhone illustration showing a registration form with an invalid email error message on mobile." class="img-fluid rounded-4" loading="lazy" src="images/mobile-registration-error.png"/>
+<figcaption class="mt-2 small text-center"><strong>iPhone mobile:</strong> negative path with a validation message for an invalid email.</figcaption>
+</figure>
+</div>
+<div class="accordion mt-3">
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button aria-controls="panel-1" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#panel-1" data-bs-toggle="collapse" type="button">
+         Planned web quality checks
+        </button>
+</h3>
+<div class="accordion-collapse collapse" id="panel-1">
+<div class="accordion-body">
+<p>
+          Chromium, Firefox and WebKit; keyboard navigation; accessible labels; color contrast; visual regression; responsive breakpoints. Automated accessibility checks should be complemented by manual review.
+         </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="projects">
+<p class="eyebrow">07 / FEATURED CASE STUDY</p>
+<h2>
+      Order management: from design to testing
+     </h2>
+<div class="project card p-3 p-lg-4">
+<div class="row g-4">
+<div class="col-12 col-md-6">
+<span class="tag">
+         STARTER PROJECT
+        </span>
+<h3>
+         End-to-end quality engineering
+        </h3>
+<p>
+         Define order rules, model the system, implement a responsive interface, test the calculator, and document evidence.
+        </p>
+<a class="btn btn-primary" href="#automation">
+         Open playground →
+        </a>
+</div>
+<div class="col-12 col-md-6">
+<h3>
+         Project roadmap
+        </h3>
+<ul class="roadmap">
+<li>
+          Implemented: responsive website and calculator
+         </li>
+<li>Included: Playwright testing examples and an interactive QA demonstration</li>
+<li>
+          Planned: ERD, REST API and database
+         </li>
+<li>Next step: integrate tests into CI and publish results</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="about-project" id="about">
+<p class="eyebrow">08 / ABOUT THE PROJECT</p>
+<h2>About Quality by Design</h2>
+<p class="intro">Quality by Design is a portfolio exploring how early defect prevention,
+  test automation, and thoughtful use of AI improve software quality throughout the SDLC.
+  It brings together real-world QA practices, a sample testing playground, and responsive
+  design examples.</p>
+</section><section id="privacy">
+<p class="eyebrow">09 / SITE INFORMATION</p>
+<h2>
+      Privacy policy and credits
+     </h2>
+<div class="accordion mt-3">
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button aria-controls="panel-2" aria-expanded="true" class="accordion-button" data-bs-target="#panel-2" data-bs-toggle="collapse" type="button">
+         Privacy policy
+        </button>
+</h3>
+<div class="accordion-collapse collapse show" id="panel-2">
+<div class="accordion-body">
+<p>
+          This educational portfolio does not request personal, payment or account information. The order calculator processes fictional numeric inputs locally in your browser and does not send or store them. The site code contains no analytics or tracking scripts. If hosted online, the hosting provider may process routine access logs according to its own privacy policy.
+         </p>
+</div>
+</div>
+</div>
+</div>
+<div class="accordion mt-3">
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button aria-controls="panel-3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#panel-3" data-bs-toggle="collapse" type="button">
+         Image and template credits
+        </button>
+</h3>
+<div class="accordion-collapse collapse" id="panel-3">
+<div class="accordion-body"><p>The testing-tree infographic and the three separate registration illustrations (desktop success, iPad form, and iPhone validation error) were created specifically for this portfolio using AI-assisted image generation in December 2026. These illustrations use fictional examples and sample data. No third-party photographs or pre-designed website templates were used. The layout combines Bootstrap 5 with original custom CSS.</p></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer>
+<div class="container-xl footer d-flex flex-wrap gap-3 align-items-start">
+<span>
+     This site is for a semester project in IMED 1341. Created by Svetlana Kocherry, November 25, 2026.
+    </span>
+<a href="#privacy">
+     Privacy policy &amp; credits
+    </a>
+<a href="#home">
+     Back to top ↑
+    </a>
+</div>
+</footer>
+</body>
+</html>
